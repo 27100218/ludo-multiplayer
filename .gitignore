@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+build/
+client/dist/
+
+# Secrets — NEVER commit (contains real MongoDB URI)
+config.env
+server/config.env
+.env
+*.env.local
+
+# Vite / cache junk
+.vite/
+*.timestamp-*.mjs
+*.local
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+dummy.txt
